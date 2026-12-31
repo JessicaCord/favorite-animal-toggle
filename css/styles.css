@@ -1,0 +1,32 @@
+body {
+	margin: 1rem auto;
+	padding: 2rem;
+	text-align: center;
+	background-color: black;
+}
+
+button {
+	font-size: 1.3rem;
+	padding: 1rem;
+	margin: 1rem 0;
+	border-radius: 40px;
+	border: 3px solid white;
+	background-color: hotpink;
+}
+
+.hidden {
+	display: none;
+}
+
+div {
+	font-size: 10rem;
+}
+
+h1 {
+	color: white;
+	font-size: 1.5rem;
+	text-align: center;
+	padding-top: 5rem;
+	margin: 14px auto;
+	max-width: 300px;
+}
